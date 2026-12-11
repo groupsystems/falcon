@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Pixel-art HTTP server banner">
+  <rect width="1200" height="300" fill="#08111f"/>
+  <g fill="#10243a" opacity=".75">
+    <path d="M0 50h1200v2H0zM0 100h1200v2H0zM0 150h1200v2H0zM0 200h1200v2H0zM0 250h1200v2H0z"/>
+    <path d="M50 0h2v300h-2zM150 0h2v300h-2zM250 0h2v300h-2zM350 0h2v300h-2zM450 0h2v300h-2zM550 0h2v300h-2zM650 0h2v300h-2zM750 0h2v300h-2zM850 0h2v300h-2zM950 0h2v300h-2zM1050 0h2v300h-2zM1150 0h2v300h-2z"/>
+  </g>
+  <g fill="#183653">
+    <rect x="86" y="48" width="8" height="8"/><rect x="102" y="64" width="8" height="8"/><rect x="1100" y="42" width="8" height="8"/>
+    <rect x="1056" y="220" width="8" height="8"/><rect x="134" y="230" width="8" height="8"/><rect x="926" y="70" width="8" height="8"/>
+  </g>
+  <g stroke="#27d3c2" stroke-width="6" fill="none" shape-rendering="crispEdges">
+    <path d="M220 150H330M870 150H980M600 72V112M600 188V228"/>
+  </g>
+  <g fill="#f4b942" shape-rendering="crispEdges">
+    <rect x="302" y="142" width="16" height="16"/><rect x="882" y="142" width="16" height="16"/><rect x="592" y="104" width="16" height="16"/><rect x="592" y="180" width="16" height="16"/>
+  </g>
+  <g shape-rendering="crispEdges">
+    <rect x="390" y="78" width="420" height="144" fill="#17324c"/>
+    <rect x="410" y="58" width="380" height="20" fill="#245273"/>
+    <rect x="410" y="222" width="380" height="20" fill="#0b1c31"/>
+    <rect x="430" y="100" width="340" height="10" fill="#2a6680"/>
+    <rect x="430" y="120" width="210" height="10" fill="#20c997"/>
+    <rect x="430" y="140" width="270" height="10" fill="#35b9dc"/>
+    <rect x="430" y="160" width="150" height="10" fill="#f4b942"/>
+    <rect x="730" y="102" width="12" height="12" fill="#20c997"/><rect x="730" y="122" width="12" height="12" fill="#20c997"/><rect x="730" y="142" width="12" height="12" fill="#f4b942"/>
+  </g>
+  <g fill="#35b9dc" shape-rendering="crispEdges">
+    <rect x="172" y="130" width="16" height="16"/><rect x="188" y="114" width="16" height="16"/><rect x="204" y="98" width="16" height="16"/>
+    <rect x="996" y="168" width="16" height="16"/><rect x="1012" y="184" width="16" height="16"/><rect x="1028" y="200" width="16" height="16"/>
+  </g>
+  <g fill="#20c997" shape-rendering="crispEdges">
+    <rect x="70" y="86" width="12" height="12"/><rect x="82" y="74" width="12" height="12"/><rect x="94" y="86" width="12" height="12"/><rect x="82" y="98" width="12" height="12"/>
+    <rect x="1090" y="180" width="12" height="12"/><rect x="1102" y="168" width="12" height="12"/><rect x="1114" y="180" width="12" height="12"/><rect x="1102" y="192" width="12" height="12"/>
+  </g>
+</svg>
